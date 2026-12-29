@@ -8,7 +8,7 @@ function App() {
 
   return (
     <main>
-      <h1>Word Counter</h1>
+      <h1>My Word Counter</h1>
       <textarea
         rows="10"
         cols="50"
