@@ -1,14 +1,14 @@
-import { useState } from 'react'
+import { useState } from "react";
 
 function App() {
-  const [text, setText] = useState('')
+  const [text, setText] = useState("");
 
-  const words = text.trim() ? text.trim().split(/\s+/).length : 0
-  const characters = text.length
+  const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+  const characters = text.length;
 
   return (
     <main>
-      <h1>Word Counter web app</h1>
+      <h1>My Word Counter</h1>
       <textarea
         rows="10"
         cols="50"
@@ -19,7 +19,7 @@ function App() {
       <p>Words: {words}</p>
       <p>Characters: {characters}</p>
     </main>
-  )
+  );
 }
 
-export default App
+export default App;
